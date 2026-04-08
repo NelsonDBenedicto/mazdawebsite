@@ -1,0 +1,260 @@
+*{ margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+	list-style: none;
+	 text-decoration: none;
+	 font-family:'Roboto',sans-serif;
+   font-weight: bold;
+} 
+body{
+  background: url(bgmodels.png)no-repeat center center fixed;
+	  background-attachment: fixed;
+	  background-position: none;
+	 height: 100px;
+    font-family:'Roboto',sans-serif;
+}
+
+.navigation {
+  position: fixed;
+  z-index: 900;       
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 70px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 0 40px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  position: absolute;
+  
+}
+
+.navigation h1 {
+  font-family:'Poppins',sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 2px;
+}
+.pic02 {
+    position: absolute;
+    bottom: 547px;     
+    right: 1217px;     
+    width: 150px;
+  	height: 105px;
+    z-index: 9999; /* ⬅️ Add this line or increase its value */
+}
+
+.navigation ul {
+  display: flex;
+  list-style: none;
+  padding-left: 25px;
+  
+}
+
+.navigation li {
+  text-transform: capitalize;
+  font-weight: 500;
+}
+
+.navigation{
+    background: TRANSPARENT;
+	backdrop-filter: blur(10px);
+    padding: 15px 50px;
+	box-shadow: 0 5px 15px;
+
+}
+.navigation a {
+  color: #f7f1f1;
+  font-size: 16px;
+  font-family:'Poppins',sans-serif;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+ transition: all 0.3s ease-in-out;
+
+}
+
+.navigation a:hover {
+  background: #2a1a1f;
+  color: #b41925;
+}
+
+.footer{
+	background: transparent;
+	backdrop-filter: blur(10px);
+	color: white;
+	padding: 15px;
+    box-shadow: 0 5px 15px;
+	text-align: center;
+    margin-top: -51px;    
+	bottom: 0;            
+	left: 0;
+	width: 100%;
+	z-index: 1000;
+}
+
+.footer-container{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 15px;
+	width: 100%;
+}
+	.social-icons{
+		display: flex;
+		gap: 20px;
+	}
+	.social-icons a{
+		color: white;
+		font-size: 20px;
+	}
+	.social-icons a:hover{
+		 color: #9E1B32;
+}
+
+/* ===== WRAPPER ===== */
+.portfolio-wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 80px 20px;
+}
+
+/* ===== MAIN CARD ===== */
+.portfolio-card {
+    width: 100%;
+    max-width: 1000px;
+    background: #ffffff;
+    border-radius: 8px; /* Mas sharp/modern kesa sa 20px */
+    padding: 60px;
+    box-shadow: 0 30px 80px rgba(0,0,0,0.15);
+    border-top: 5px solid #860000; /* Soul Red signature accent */
+}
+
+/* ===== HEADER ===== */
+.portfolio-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.portfolio-header h1 {
+    font-size: 42px; /* Mas malaki at bold */
+    font-weight: 800;
+    letter-spacing: 5px;
+    margin-top: 20px;
+    color: #1a1a1a; /* Darker neutral black para sa premium feel */
+    text-transform: uppercase;
+}
+
+.portfolio-header p {
+    font-size: 13px;
+    letter-spacing: 6px;
+    color: #860000;
+    margin-top: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+/* ===== GRID SYSTEM ===== */
+.top-grid {
+    display: grid;
+    grid-template-columns: 1fr 220px 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+    align-items: center;
+}
+
+.middle-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+/* ===== MAZDA BOX STYLE ===== */
+.box, .full-box {
+    background: #ffffff;
+    border-radius: 4px; /* Industrial look */
+    padding: 30px;
+    margin-top: 20px;
+    border-left: 3px solid #860000; /* Red line accent sa gilid */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(134, 0, 0, 0.1);
+}
+
+/* Section Titles */
+.box h3, .full-box h3 {
+    font-size: 14px;
+    letter-spacing: 2px;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* ===== PROFILE (The "Centerpiece") ===== */
+.profile-box {
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.profile-box img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #f0f0f0;
+    outline: 2px solid #860000; /* Double border effect */
+    padding: 5px;
+}
+
+/* ===== TEXT & LISTS ===== */
+.box p, .full-box p, ul li {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #444;
+}
+
+ul {
+    padding-left: 20px;
+    list-style-type: square; /* Mas masculine/modern */
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+/* ===== CONTACT LINK BUTTONS (Dagdag ko 'to) ===== */
+/* Kung gagamit ka ng links para sa contact info mo */
+.contact-link {
+    display: inline-block;
+    color: #860000;
+    text-decoration: none;
+    font-weight: 700;
+    margin-top: 10px;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.contact-link:hover {
+    border-bottom: 2px solid #860000;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:900px){
+    .portfolio-card { padding: 30px; }
+    .top-grid { grid-template-columns: 1fr; }
+    .middle-grid { grid-template-columns: 1fr; }
+    .portfolio-header h1 { font-size: 28px; }
+}
